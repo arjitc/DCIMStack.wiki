@@ -1,3 +1,12 @@
+Create a new folder under /opt,
+
+    mkdir /opt/dcimstack
+
+Clone the git repo,
+
+    cd /opt
+    git clone https://github.com/arjitc/DCIMStack.git dcimstack
+
 Create a new vHost or update your existing vHost at 
 
     /etc/apache2/sites-enabled
