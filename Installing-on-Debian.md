@@ -1,7 +1,9 @@
 Create a new vHost or update your existing vHost at 
+
     /etc/apache2/sites-enabled
 
 in our case,
+
     nano domain.com.conf
 
 and paste the following into it,
