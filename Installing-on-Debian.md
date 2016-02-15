@@ -7,6 +7,11 @@ Clone the git repo,
     cd /opt
     git clone https://github.com/arjitc/DCIMStack.git dcimstack
 
+Set permissions,
+   
+    cd /opt
+    chown -R www-data:www-data dcimstack
+
 Create a new vHost or update your existing vHost at 
 
     /etc/apache2/sites-enabled
