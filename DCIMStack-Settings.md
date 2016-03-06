@@ -4,7 +4,7 @@
 
 DCIMStack offers LibreNMS integration to display graphs from LibreNMS into DCIMStack, currently this is enabled only for network ports.
 
-Tip: The name of the network device in DCIMStack has to be the same as it's in LibreNMS for graphs to work.
+Tip: The name of the network device (physical label) in DCIMStack has to be the same as it's in LibreNMS for graphs to work.
 
 Under the LibreNMS tab, you'll notice 2 tabs:
 * LibreNMS API Key
