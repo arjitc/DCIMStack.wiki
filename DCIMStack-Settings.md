@@ -17,7 +17,9 @@ This is the API key from LibreNMS that you input here.
 ### LibreNMS API Endpoint
 
 This is the LibreNMS API endpoint required for us to access your LibreNMS device,
-Example: http://librenms.domain.com/api/v0/devices/
+
+Example: 
+`http://librenms.domain.com/api/v0/devices/`
 
 
  
